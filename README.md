@@ -17,15 +17,6 @@
   <img src="https://skillicons.dev/icons?i=figma,html,css,js,python,git,github,vscode" />
 </p>
 
----
-
-### 📊 GitHub Stats
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=naaman-007&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naaman-007&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
----
 
 ### 🐍 Contribution Snake
 <div align="center">
