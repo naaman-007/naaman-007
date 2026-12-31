@@ -8,7 +8,6 @@
 - 🎨 **UI & Web:** Clean interfaces aur modern web apps par kaam karta hoon.
 - 💻 **Skills:** Figma • HTML/CSS • JavaScript • Python • Git
 - 🌱 **Focus:** Daily projects, UI experiments aur continuous learning.
-- 🔗 **Main Account:** [@naman-soni09](https://github.com/naman-soni09)
 
 ---
 
